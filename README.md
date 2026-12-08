@@ -55,4 +55,3 @@ js/booking.js     public booking widget
 tests/            node:test suites
 ```
 
-See `GRAPHIC_ASSET_PLAN.md` for brand/graphic assets.
